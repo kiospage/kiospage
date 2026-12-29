@@ -1,0 +1,7 @@
+site_name: KiosPage (kiospage.com) Documentation
+site_url: https://kiospage.readthedocs.io/
+site_description: Dokumentasi resmi KiosPage (kiospage.com) - Platform sewa website usaha siap pakai, Billing WiFi MikroTik, Kedai QR, Travel & QRIS 0% potongan asal Indonesia.
+nav:
+  - Beranda: index.md
+  - Billing WiFi MikroTik: billing-wifi.md
+  - Tentang KiosPage: tentang.md
