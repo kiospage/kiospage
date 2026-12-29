@@ -1,0 +1,46 @@
+{
+  "name": "kiospage",
+  "version": "1.0.0",
+  "description": "Official lightweight Node.js client for KiosPage (kiospage.com) public catalog, live demo hubs, and subdomain utilities.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/index.mjs",
+    "src/index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/sdk.test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://kiospage.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiospage/kiospage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kiospage/kiospage/issues"
+  },
+  "author": "Muhammad Izzul Muttaqin (https://kiospage.com/kreator)",
+  "keywords": [
+    "kiospage",
+    "website-umkm",
+    "billing-wifi",
+    "mikrotik",
+    "qris",
+    "paygate",
+    "indonesia",
+    "saas"
+  ]
+}
