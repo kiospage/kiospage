@@ -1,0 +1,26 @@
+{
+  "name": "kiospage/kiospage",
+  "description": "KiosPage (kiospage.com) - Official PHP SDK for KiosPage SaaS Website Platform, Billing WiFi MikroTik, Kedai QRIS & PayGate (paygate.cv) in Indonesia.",
+  "type": "library",
+  "keywords": ["kiospage", "paygate", "qris", "umkm", "billing-wifi", "mikrotik", "website-usaha", "indonesia"],
+  "homepage": "https://kiospage.com/",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Muhammad Izzul Muttaqin",
+      "homepage": "https://kiospage.com/kreator"
+    }
+  ],
+  "support": {
+    "docs": "https://kiospage.com/katalog",
+    "source": "https://github.com/kiospage/kiospage"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "KiosPage\\": "src/"
+    }
+  }
+}
